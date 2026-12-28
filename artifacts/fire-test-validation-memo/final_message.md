@@ -1,0 +1,1 @@
+Saved a draft comparison in output/validation.docx. The companion calculation overpredicts furnace endurance. The absolute difference is outside the specified tolerance and exceeds the combined uncertainty. No rating change authorized.

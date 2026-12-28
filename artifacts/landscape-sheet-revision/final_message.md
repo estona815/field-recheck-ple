@@ -1,0 +1,1 @@
+The unsigned decision memo is in output/memorandum.docx. Keep the target conditional pending written planning direction and a coordinated water and planting update. No transmittal was made.

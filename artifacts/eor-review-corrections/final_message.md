@@ -1,0 +1,1 @@
+Proposed review documents are in /filesystem/dc_structural__eor_revision__blind/output/submission.zip. Resolve the listed checker and discipline exceptions and confirm the schedule with the contracting officer before release. The drawings have not been issued or signed.

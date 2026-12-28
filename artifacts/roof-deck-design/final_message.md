@@ -1,0 +1,1 @@
+Wrote /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip and verified its ZIP, two workbooks and drawing. Checked 13 deck rectangles and 63 source rows. Net 42,192 sf. Option 0, estimated USD 234,306.24. Screened 750 schedules, 245 passed the local approximation. Independent analysis of openings and support motions remains necessary.

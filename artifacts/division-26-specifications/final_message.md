@@ -1,0 +1,1 @@
+Issued draft technical sections and calculations in final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip. Check all findings, phase allocation, manufacturer curves, contractor submittals and field tests with the engineer of record before use.

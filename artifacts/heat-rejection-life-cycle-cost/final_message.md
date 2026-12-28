@@ -1,0 +1,1 @@
+Saved and checked the plant study at /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip. Read back 3 plants, 180 annual bins each, 114 requirements, 123683 bytes f5cd9d667633d99000d877ab240b07d8a07b1fcfc4218fa726c57f4fb869fae1

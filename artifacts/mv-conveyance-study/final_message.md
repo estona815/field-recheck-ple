@@ -1,0 +1,1 @@
+Prepared a study workbook and report at final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip. Screened 34 alternatives. Verify subsurface conflicts, access, pull geometry and subsurface conditions before releasing a design for construction.

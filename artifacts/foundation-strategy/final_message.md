@@ -1,0 +1,1 @@
+Saved the geometry, improvement plan, schedule, feasibility comparison, basis and register in /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip. Reviewed 36 foundations. Simulated estimate USD 456353.5. For engineering review only.

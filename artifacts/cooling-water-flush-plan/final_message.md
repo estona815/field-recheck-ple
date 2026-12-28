@@ -1,0 +1,1 @@
+Prepared the seven-file cooling water study in final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip. 174 of 360 schedule variants passed the resource and buffer screen. Verify site storage and pump duty, chart deficiencies, release sampling and permit validity before relying on the design. No actual field test is claimed.
